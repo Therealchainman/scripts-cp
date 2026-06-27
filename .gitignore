@@ -1,0 +1,16 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated visualization output
+*.html
+*.gif
+*.mp4
+
+# Editor / OS
+.DS_Store
+.vscode/
